@@ -13,11 +13,11 @@ The chain is a fork of [Hive](https://hive.io), so the standard Hive RPC surface
 | | |
 |---|---|
 | Consensus | Delegated Proof of Stake with Proof of Brain, 3-second blocks |
-| Tokens | **PXA** (PIXA TOKEN), **PXS** (PIXA SUPRA), **PXP** (PIXA POWER) |
+| Tokens | **PIXA**, the native token; **PXS** (Pixa Supra); **PXP** (Pixa Power), which is staked PIXA |
 | Key prefix | `PIX` |
 | Public RPC | `https://api.pixagram.com` |
 | P2P seed | `api.pixagram.com:2001` |
-| Current release | hived **1.31.1**. Hardfork 30 has been active since block 949,330; hardfork 31 is dated 2026-12-21 12:00 UTC |
+| Current release | hived **1.31.1**. Hardfork 30 has been active since block 949,330; [hardfork 31](https://pixa.org/wiki/governance/hardfork-31.html), with native NFTs, a new voting bar and a new author reward curve, is dated 2026-12-21 12:00 UTC |
 
 Pixagram has **no passive yield by design**. PXS interest and the vesting reward are both fixed at zero in consensus code. Rewards go to people who create, curate and run the network.
 
@@ -28,7 +28,7 @@ Pixagram has **no passive yield by design**. PXS interest and the vesting reward
 | Understand the chain and its code | [`pixacore`](https://github.com/pixagram-blockchain/pixacore) — the blockchain node (`hived`), C++ |
 | Run a witness | [`pixa-node-witness`](https://github.com/pixagram-blockchain/pixa-node-witness) — minimal Docker setup that joins mainnet |
 | Run a public API node | [`pixa-node-api`](https://github.com/pixagram-blockchain/pixa-node-api) — hived, HAF, Pixamind, Jussi and TLS |
-| See the reference deployment | [`alphanet`](https://github.com/pixagram-blockchain/alphanet) — the stack behind api.pixagram.com |
+| See where the two setups come from | [`alphanet`](https://github.com/pixagram-blockchain/alphanet) — the original development stack they were split out of; it still pins the 1.30.1 images |
 | Publish a witness price feed | [`bigmac-feed`](https://github.com/pixagram-blockchain/bigmac-feed) — Go |
 | Build an app in JavaScript | [`pixaclient`](https://github.com/pixagram-blockchain/pixaclient) — RPC client library, published on npm as `@pixagram/dpixa` |
 | Read or correct the documentation | [`information`](https://github.com/pixagram-blockchain/information) — the wiki published at [pixa.org/wiki](https://pixa.org/wiki/) |
