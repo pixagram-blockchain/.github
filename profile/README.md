@@ -4,7 +4,7 @@
 
 The chain is a fork of [Hive](https://hive.io), so the standard Hive RPC surface, tooling and libraries work out of the box. Mainnet has been live since 4 September 2026.
 
-[pixagram.com](https://pixagram.com) · [Documentation](https://pixagram-blockchain.github.io/doc-website/) · [Witness status](https://pixagram.com/witness-status/) · [pixa.org](https://pixa.org)
+[pixagram.com](https://pixagram.com) · [Documentation](https://pixa.org/wiki/) · [Witness status](https://pixagram.com/witness-status/) · [pixa.org](https://pixa.org)
 
 ---
 
@@ -17,7 +17,7 @@ The chain is a fork of [Hive](https://hive.io), so the standard Hive RPC surface
 | Key prefix | `PIX` |
 | Public RPC | `https://api.pixagram.com` |
 | P2P seed | `api.pixagram.com:2001` |
-| Current release | hived **1.29.0**, hardfork 29 active since block 402205 |
+| Current release | hived **1.31.1**. Hardfork 30 has been active since block 949,330; hardfork 31 is dated 2026-12-21 12:00 UTC |
 
 Pixagram has **no passive yield by design**. PXS interest and the vesting reward are both fixed at zero in consensus code. Rewards go to people who create, curate and run the network.
 
@@ -25,15 +25,16 @@ Pixagram has **no passive yield by design**. PXS interest and the vesting reward
 
 | I want to… | Repository |
 |---|---|
-| Understand the chain and its code | [`pixagram`](https://github.com/pixagram-blockchain/pixagram) — the blockchain node (`hived`), C++ |
-| Run a witness | [`witness`](https://github.com/pixagram-blockchain/witness) — minimal Docker setup that joins mainnet |
-| Run a public API node | [`pixagram-node`](https://github.com/pixagram-blockchain/pixagram-node) — hived, HAF, Hivemind, Jussi and TLS |
+| Understand the chain and its code | [`pixacore`](https://github.com/pixagram-blockchain/pixacore) — the blockchain node (`hived`), C++ |
+| Run a witness | [`pixa-node-witness`](https://github.com/pixagram-blockchain/pixa-node-witness) — minimal Docker setup that joins mainnet |
+| Run a public API node | [`pixa-node-api`](https://github.com/pixagram-blockchain/pixa-node-api) — hived, HAF, Pixamind, Jussi and TLS |
 | See the reference deployment | [`alphanet`](https://github.com/pixagram-blockchain/alphanet) — the stack behind api.pixagram.com |
 | Publish a witness price feed | [`bigmac-feed`](https://github.com/pixagram-blockchain/bigmac-feed) — Go |
-| Build an app in JavaScript | [`dpixa`](https://github.com/pixagram-blockchain/dpixa) — RPC client library |
+| Build an app in JavaScript | [`pixaclient`](https://github.com/pixagram-blockchain/pixaclient) — RPC client library, published on npm as `@pixagram/dpixa` |
+| Read or correct the documentation | [`information`](https://github.com/pixagram-blockchain/information) — the wiki published at [pixa.org/wiki](https://pixa.org/wiki/) |
 | Give an AI agent chain context | [`pixagram-skill`](https://github.com/pixagram-blockchain/pixagram-skill) — Claude skill with endpoints, tokens and differences from Hive |
 
-Supporting infrastructure: [`haf`](https://github.com/pixagram-blockchain/haf) and [`hivemind`](https://github.com/pixagram-blockchain/hivemind) index the chain for social APIs. [`witness-status`](https://github.com/pixagram-blockchain/witness-status) powers the live witness dashboard.
+Supporting infrastructure: [`haf`](https://github.com/pixagram-blockchain/haf) and [`pixamind`](https://github.com/pixagram-blockchain/pixamind) index the chain for the social and NFT APIs. [`witness-status`](https://github.com/pixagram-blockchain/witness-status) powers the live witness dashboard.
 
 ## Pixel-art toolkit
 
@@ -54,5 +55,5 @@ curl -s https://api.pixagram.com -H 'Content-Type: application/json' \
 
 ## Governance
 
-Witnesses are elected by stake-weighted vote and produce blocks in turn. Protocol changes ship as hardforks that activate only after enough scheduled witnesses vote for them. Community projects are funded through the **DPF** (Decentralized Proposal Fund), which receives 15 % of inflation.
+Witnesses are elected by stake-weighted vote and produce blocks in turn. Protocol changes ship as hardforks that activate only after enough scheduled witnesses vote for them. Community projects are funded through the **DPF** (Decentralized Pixa Fund), which receives 15 % of inflation.
 
