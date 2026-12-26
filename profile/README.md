@@ -27,14 +27,14 @@ Pixagram has **no passive yield by design**. PXS interest and the vesting reward
 |---|---|
 | Understand the chain and its code | [`pixacore`](https://github.com/pixagram-blockchain/pixacore) — the blockchain node (`hived`), C++ |
 | Run a witness | [`pixa-node-witness`](https://github.com/pixagram-blockchain/pixa-node-witness) — minimal Docker setup that joins mainnet |
-| Run a public API node | [`pixa-node-api`](https://github.com/pixagram-blockchain/pixa-node-api) — hived, HAF, Pixamind, Jussi and TLS |
+| Run a public API node | [`pixa-node-api`](https://github.com/pixagram-blockchain/pixa-node-api) — hived, PAF, Pixamind, Jussi and TLS |
 | See where the two setups come from | [`alphanet`](https://github.com/pixagram-blockchain/alphanet) — the original development stack they were split out of; it still pins the 1.30.1 images |
 | Publish a witness price feed | [`bigmac-feed`](https://github.com/pixagram-blockchain/bigmac-feed) — Go |
 | Build an app in JavaScript | [`pixaclient`](https://github.com/pixagram-blockchain/pixaclient) — RPC client library, published on npm as `@pixagram/dpixa` |
 | Read or correct the documentation | [`information`](https://github.com/pixagram-blockchain/information) — the wiki published at [pixa.org/wiki](https://pixa.org/wiki/) |
 | Give an AI agent chain context | [`pixagram-skill`](https://github.com/pixagram-blockchain/pixagram-skill) — Claude skill with endpoints, tokens and differences from Hive |
 
-Supporting infrastructure: [`haf`](https://github.com/pixagram-blockchain/haf) and [`pixamind`](https://github.com/pixagram-blockchain/pixamind) index the chain for the social and NFT APIs. [`witness-status`](https://github.com/pixagram-blockchain/witness-status) powers the live witness dashboard.
+Supporting infrastructure: [`paf`](https://github.com/pixagram-blockchain/paf) (PAF, Pixagram's fork of Hive's HAF) and [`pixamind`](https://github.com/pixagram-blockchain/pixamind) index the chain for the social and NFT APIs, and [`pafah`](https://github.com/pixagram-blockchain/pafah) (PAFAH, the fork of HAfAH) is the account history application Pixamind installs. [`witness-status`](https://github.com/pixagram-blockchain/witness-status) powers the live witness dashboard.
 
 ## Pixel-art toolkit
 
