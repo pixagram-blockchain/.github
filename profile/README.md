@@ -17,7 +17,7 @@ The chain is a fork of [Hive](https://hive.io), so the standard Hive RPC surface
 | Key prefix | `PIX` |
 | Public RPC | `https://api.pixagram.com` |
 | P2P seed | `api.pixagram.com:2001` |
-| Current release | hived **1.31.1**. Hardfork 30 has been active since block 949,330; [hardfork 31](https://pixa.org/wiki/governance/hardfork-31.html), with native NFTs, a new voting bar and a new author reward curve, is dated 2026-12-21 12:00 UTC |
+| Current release | hived **1.31.1**. [Hardfork 31](https://pixa.org/wiki/governance/hardfork-31.html), with native NFTs, a new voting bar and a new author reward curve, has been active since 2026-12-21, block 3,107,583 |
 
 Pixagram has **no passive yield by design**. PXS interest and the vesting reward are both fixed at zero in consensus code. Rewards go to people who create, curate and run the network.
 
