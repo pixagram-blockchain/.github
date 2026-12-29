@@ -17,7 +17,7 @@ The chain is a fork of [Hive](https://hive.io), so the standard Hive RPC surface
 | Key prefix | `PIX` |
 | Public RPC | `https://api.pixagram.com` |
 | P2P seed | `api.pixagram.com:2001` |
-| Current release | hived **1.31.1**. [Hardfork 31](https://pixa.org/wiki/governance/hardfork-31.html), with native NFTs, a new voting bar and a new author reward curve, has been active since 2026-12-21, block 3,107,583 |
+| Current release | hived **1.32.1**, for [hardfork 32](https://pixa.org/wiki/governance/hardfork-32.html), set for 2026-12-31 12:00 UTC: conversions between PIXA and PXS limited by Pixa Power, and two lists with which 17 witnesses can restrict an account. Every node needs this release by then. [Hardfork 31](https://pixa.org/wiki/governance/hardfork-31.html), with native NFTs, a new voting bar and a new author reward curve, has been active since 2026-12-21, block 3,107,583 |
 
 Pixagram has **no passive yield by design**. PXS interest and the vesting reward are both fixed at zero in consensus code. Rewards go to people who create, curate and run the network.
 
@@ -55,5 +55,5 @@ curl -s https://api.pixagram.com -H 'Content-Type: application/json' \
 
 ## Governance
 
-Witnesses are elected by stake-weighted vote and produce blocks in turn. Protocol changes ship as hardforks that activate only after enough scheduled witnesses vote for them. Community projects are funded through the **DPF** (Decentralized Pixa Fund), which receives 15 % of inflation.
+Witnesses are elected by stake-weighted vote and produce blocks in turn. Protocol changes ship as hardforks that activate only after 17 of the 21 scheduled witnesses run them. From hardfork 32 on, 17 of the 21 most-voted witnesses can together stop an account's transfers or its votes, through [public lists](https://pixa.org/wiki/governance/hardfork-32.html). Community projects are funded through the **DPF** (Decentralized Pixa Fund), which receives 15 % of inflation. From hardfork 32 on its payments shrink when the debt ratio is above 10 % and stop at 15 %.
 
